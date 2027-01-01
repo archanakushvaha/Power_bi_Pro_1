@@ -123,7 +123,7 @@ Power Query Editor (Applied Steps)
 └── README.md                 # Project documentation
 
 
-🎥 Video Explanation :
+🎥 Video Explanation : https://drive.google.com/file/d/19gi9OkMFDw5v4OUQ1iYRJGTc6RQdOk1q/view?usp=sharing
 
 #### 👤 Author
 
